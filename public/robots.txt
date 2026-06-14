@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Disallow build and API endpoints
+Disallow: /api/
+
+Sitemap: https://aapex.vercel.app/sitemap.xml

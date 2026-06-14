@@ -1,0 +1,3 @@
+# QR Code Image Placeholder
+# This file represents where your QR code image should be placed
+# Copy your actual QR code image to: public/images/qr-code.jpg
